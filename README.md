@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="d-header.svg?v=2" width="100%" alt="Raghav Sharma, machine learning engineer. Four projects, four public repos, live demos where they exist, and numbers you can check.">
+  <img src="d-header.svg?v=3" width="100%" alt="Raghav Sharma, machine learning engineer. Four projects, four public repos, live demos where they exist, and numbers you can check.">
 </div>
 
 <img src="d-marquee.svg" width="100%" alt="Python, scikit-learn, XGBoost, TensorFlow, Keras, pandas, NumPy, SHAP, Streamlit, Jupyter, Git">
