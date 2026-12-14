@@ -1,136 +1,37 @@
-<h1 align="center">🤖 Hey, I'm <span style="color:#00BFFF;">Raghav Sharma</span></h1>
-<h3 align="center">Machine Learning Engineer | AI & Deep Learning Enthusiast</h3>
+<div align="center">
+  <img src="assets/readme/d-header.svg" width="100%" alt="Raghav Sharma, machine learning engineer. Four projects, four public repos, live demos where they exist, and numbers you can check.">
+</div>
 
-<p align="center">
-  <img src="https://github.com/revron23/revron23/blob/main/assets/stack/ai-hero-2.gif" width="420" alt="AI Neural Brain Animation"/>
-</p>
+<img src="assets/readme/d-marquee.svg" width="100%" alt="Python, scikit-learn, XGBoost, TensorFlow, Keras, pandas, NumPy, SHAP, Streamlit, Jupyter, Git">
 
----
+### <img src="assets/readme/chip-orange.svg" width="12" height="12" alt=""> &nbsp;01 &nbsp;&nbsp;Selected work
 
-### 🧠 About Me
+[![Customer Churn Risk Scoring: 0.88 ROC-AUC, 0.86 accuracy, 0.58 recall](assets/readme/d-row-01.svg)](https://github.com/revron23/bank-churn-risk-scoring)
+<sub>[repo](https://github.com/revron23/bank-churn-risk-scoring) &nbsp;·&nbsp; [live demo](https://bank-churn-risk-scoring-bk5g98hnwabutwr9dqfcgf.streamlit.app/)</sub>
+
+[![UAC Capacity and Care Load: R2 0.877, MAE 27.82, RMSE 33.83](assets/readme/d-row-02.svg)](https://github.com/revron23/system-capacity-and-care-load-analytics-for-unaccompanied-children)
+<sub>[repo](https://github.com/revron23/system-capacity-and-care-load-analytics-for-unaccompanied-children) &nbsp;·&nbsp; [live demo](https://system-capacity-and-care-load-analytics-for-unaccompanied-chil.streamlit.app/)</sub>
+
+[![Gait Abnormality Detection: 95.57% accuracy, 5-fold cross-validation, best of 4 models](assets/readme/d-row-03.svg)](https://github.com/revron23/gait-abnormality-detection-cnn)
+<sub>[repo](https://github.com/revron23/gait-abnormality-detection-cnn)</sub>
+
+[![Bitcoin Sentiment Analysis: 211,218 trades, 32 accounts, 246 symbols](assets/readme/d-row-04.svg)](https://github.com/revron23/bitcoin-sentiment-analysis)
+<sub>[repo](https://github.com/revron23/bitcoin-sentiment-analysis)</sub>
+
+### <img src="assets/readme/chip-violet.svg" width="12" height="12" alt=""> &nbsp;02 &nbsp;&nbsp;Tools
+
+Python &nbsp;/&nbsp; scikit-learn &nbsp;/&nbsp; XGBoost &nbsp;/&nbsp; TensorFlow and Keras &nbsp;/&nbsp; pandas &nbsp;/&nbsp; NumPy &nbsp;/&nbsp; SHAP &nbsp;/&nbsp; statsmodels &nbsp;/&nbsp; Streamlit &nbsp;/&nbsp; Git
+
+### <img src="assets/readme/chip-teal.svg" width="12" height="12" alt=""> &nbsp;03 &nbsp;&nbsp;The rest
+
 <table>
-  <tr>
-    <!-- LEFT: bullet points -->
-    <td valign="top" width="80%">
-      
-- 🎓 **B.Tech CSE (AI & ML)** – Vellore Institute of Technology, Bhopal  
-- 💡 Passionate about **Artificial Intelligence, Deep Learning, and NLP**  
-- 🧩 Focused on **AI system design** & scalable data-driven models  
-- 🏆 Ranked **Top 1100 / 32,000** in *Amazon ML 2025 Hackathon*  
-- 🧬 Attended **PreProdCorp AI Workshop** – Gait Abnormality Detection  
-- 🌱 Currently learning **MLOps & Model Deployment**
-
-    </td>
-
-    <!-- RIGHT: image / gif -->
-    <td align="center" width="40%">
-      <img src="https://github.com/revron23/revron23/blob/main/assets/stack/20251027_2358_New%20Video_simple_compose_01k8ketsqceh597dvqppy8kwnf.gif" width="260">
-      <!-- You can replace with any local file, e.g. assets/stack/about-right.gif -->
-    </td>
-  </tr>
+<tr>
+<td width="33%" valign="top"><img src="assets/readme/d-panel-now.svg" width="100%" alt="Right now: IIT Roorkee E and ICT Academy x Masai School, AI and ML program, open to ML and AI roles"></td>
+<td width="33%" valign="top"><img src="assets/readme/d-panel-bg.svg" width="100%" alt="Background: VIT Bhopal University, B.Tech CSE (AI and ML), 2022 to 2026, CGPA 8.23, Amazon ML Challenge 2025 top 1,100 of 32,000, ML intern at Unified Mentor 2026"></td>
+<td width="33%" valign="top"><img src="assets/readme/d-panel-cert.svg" width="100%" alt="Certifications: AWS Solutions Architect Associate, Ethnus Global 2024, IBM Adroit Foundation Generative AI 2024, Coursera Applied Machine Learning in Python 2024"></td>
+</tr>
 </table>
 
 ---
 
-<!-- TECH STACK (Animated Tiles) -->
-<h3>⚙️ Tech Stack</h3>
-
-<table>
-  <tr>
-    <td align="center" width="120">
-      <img src="assets/stack/python.gif" width="48" alt="Python"><br/>
-      <sub><b>Python</b></sub>
-    </td>
-    <td align="center" width="120">
-      <img src="https://github.com/revron23/revron23/blob/main/assets/stack/tensorflow.png" width="48" alt="TensorFlow"><br/>
-      <sub><b>TensorFlow</b></sub>
-    </td>
-    <td align="center" width="120">
-      <img src="https://github.com/revron23/revron23/blob/main/assets/stack/pytorch.png" width="48" alt="PyTorch"><br/>
-      <sub><b>PyTorch</b></sub>
-    </td>
-    <td align="center" width="120">
-      <img src="https://github.com/revron23/revron23/blob/main/assets/stack/sklearn.png" width="48" alt="scikit-learn"><br/>
-      <sub><b>scikit-learn</b></sub>
-    </td>
-    <td align="center" width="120">
-      <img src="https://github.com/revron23/revron23/blob/main/assets/stack/pandas.png" width="48" alt="Pandas"><br/>
-      <sub><b>Pandas</b></sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <img src="https://github.com/revron23/revron23/blob/main/assets/stack/numpy.png" width="48" alt="NumPy"><br/>
-      <sub><b>NumPy</b></sub>
-    </td>
-    <td align="center">
-      <img src="https://github.com/revron23/revron23/blob/main/assets/stack/flask.png" width="48" alt="Flask"><br/>
-      <sub><b>Flask</b></sub>
-    </td>
-    <td align="center">
-      <img src="https://github.com/revron23/revron23/blob/main/assets/stack/streamlit.png" width="48" alt="Streamlit"><br/>
-      <sub><b>Streamlit</b></sub>
-    </td>
-    <td align="center">
-      <img src="https://github.com/revron23/revron23/blob/main/assets/stack/docker.png" width="48" alt="Docker"><br/>
-      <sub><b>Docker</b></sub>
-    </td>
-    <td align="center">
-      <img src="https://github.com/revron23/revron23/blob/main/assets/stack/aws.gif" width="48" alt="AWS"><br/>
-      <sub><b>AWS</b></sub>
-    </td>
-  </tr>
-</table>
-
-
----
-
-### 🚀 Projects
-
-#### 🧠 [AI-Powered Resume Screening & Job Recommendation System](#)
-> Built an NLP-based job recommender using **BERT & Word2Vec**, automated **1000+ resume screenings** with **90%+ accuracy**.
-
-#### 🩺 [Gait Abnormality Detection using CNN](#)
-> Designed a **CNN achieving 95.6% accuracy**, outperforming SVM & KNN. Integrated into healthcare workflows.
-
-#### 💼 [Xspear – Job & Resume Platform](#)
-> Developed a **Flask + Streamlit** job portal with sub-second resume builder & intelligent job matching.
-
----
-
-### 🏅 Certifications
-- IBM–Adroit Foundation – *Generative AI (2024)*  
-- Ethnus Global – *AWS Certified Solutions Architect – Associate (2024)*  
-- Coursera – *Applied Machine Learning in Python (June 2024)*  
-
----
-
-### 🌌 AI & GitHub Highlights
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=revron23&theme=tokyonight" width="95%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=revron23&theme=tokyonight&hide_border=true" width="49%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=revron23&layout=compact&theme=tokyonight&hide_border=true" width="49%" />
-</p>
-
----
-
-### 🤝 Connect With Me
-<p align="center">
-  <a href="mailto:raghav140476@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="http://www.linkedin.com/in/raghav-sharma-23rv140476"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://github.com/revron23"><img src="https://img.shields.io/badge/GitHub-171515?style=for-the-badge&logo=github&logoColor=white" /></a>
-</p>
-
----
-
-<p align="center">
-  <img src="https://github.com/revron23/revron23/blob/main/assets/stack/yy3.gif" width="400" alt="AI Wave Animation"/>
-</p>
-
-<p align="center">
-  <i>“Turning data into intelligent decisions through AI.”</i>
-</p>
+**Let's talk.** &nbsp;[raghavportfolio.in](https://raghavportfolio.in) &nbsp;/&nbsp; [LinkedIn](https://www.linkedin.com/in/revron23/) &nbsp;/&nbsp; [raghav140476@gmail.com](mailto:raghav140476@gmail.com) &nbsp;/&nbsp; [github.com/revron23](https://github.com/revron23)
